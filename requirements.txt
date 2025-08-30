@@ -1,0 +1,10 @@
+# Install in this specific order
+numpy
+chromadb
+langchain-community
+langchain
+sentence-transformers
+transformers
+torch
+streamlit
+scikit-learn

@@ -1,0 +1,8 @@
+{
+  "num_documents": 4082,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "language_model": "EleutherAI/gpt-neo-1.3B",
+  "collection_name": "qa_knowledge_base",
+  "json_file_used": "constitution_qa.json",
+  "created_successfully": true
+}
